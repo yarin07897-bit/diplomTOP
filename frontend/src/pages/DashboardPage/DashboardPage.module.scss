@@ -1,0 +1,30 @@
+@use "../../styles/variables" as *;
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.card {
+  width: 150px;
+  padding: 12px;
+  background: $surface;
+  border: 1px solid $border;
+  color: $text;
+  text-decoration: none;
+}
+
+.count {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.muted {
+  color: $muted;
+}
+
+.error {
+  color: $danger;
+}

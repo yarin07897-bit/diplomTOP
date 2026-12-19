@@ -1,0 +1,29 @@
+# --- секреты и настройки окружения (в репозиторий попадает только .env.example) ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.sqlite3
+staticfiles/
+.pytest_cache/
+
+# --- Node / фронтенд ---
+node_modules/
+dist/
+npm-debug.log*
+
+# --- IDE и система ---
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# --- логи и дампы ---
+*.log
+*.dump

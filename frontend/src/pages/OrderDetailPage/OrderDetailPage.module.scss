@@ -1,0 +1,17 @@
+@use "../../styles/variables" as *;
+
+.columns {
+  display: flex;
+  gap: 14px;
+}
+
+.block {
+  flex: 1;
+  padding: 0 16px 8px;
+  background: $surface;
+  border: 1px solid $border;
+}
+
+.error {
+  color: $danger;
+}

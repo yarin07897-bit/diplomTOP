@@ -1,0 +1,16 @@
+@use "../../styles/variables" as *;
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.error {
+  color: $danger;
+}

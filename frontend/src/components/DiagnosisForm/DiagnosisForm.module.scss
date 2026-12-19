@@ -1,0 +1,28 @@
+@use "../../styles/variables" as *;
+
+.line {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+
+  select {
+    flex: 1;
+  }
+
+  input {
+    width: 80px;
+  }
+}
+
+.first {
+  margin-top: 16px;
+}
+
+.error {
+  color: $danger;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+}

@@ -1,0 +1,45 @@
+@use "../../styles/variables" as *;
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.menu {
+  width: 200px;
+  padding: 16px 12px;
+  background: $dark;
+}
+
+.logo {
+  display: block;
+  margin-bottom: 16px;
+  color: #fff;
+}
+
+.link,
+.active {
+  display: block;
+  padding: 8px 10px;
+  color: #cbd2d9;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.active {
+  background: $primary;
+  color: #fff;
+}
+
+.content {
+  flex: 1;
+  padding: 20px 24px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}

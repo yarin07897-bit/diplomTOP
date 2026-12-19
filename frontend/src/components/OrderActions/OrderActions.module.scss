@@ -1,0 +1,15 @@
+@use "../../styles/variables" as *;
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.force {
+  margin-top: 12px;
+}
+
+.error {
+  color: $danger;
+}

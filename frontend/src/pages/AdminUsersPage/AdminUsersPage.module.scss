@@ -1,0 +1,14 @@
+@use "../../styles/variables" as *;
+
+.hint {
+  color: $muted;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.error {
+  color: $danger;
+}

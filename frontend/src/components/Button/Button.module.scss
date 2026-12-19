@@ -1,0 +1,25 @@
+@use "../../styles/variables" as *;
+
+.button {
+  font: inherit;
+  padding: 6px 12px;
+  border: 1px solid $border-strong;
+  border-radius: 4px;
+  background: $surface;
+  cursor: pointer;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
+}
+
+.primary {
+  background: $primary;
+  border-color: $primary;
+  color: #fff;
+}
+
+.danger {
+  color: $danger;
+}

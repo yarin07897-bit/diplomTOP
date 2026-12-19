@@ -1,0 +1,15 @@
+@use "../../styles/variables" as *;
+
+.newClient {
+  display: flex;
+  gap: 8px;
+}
+
+.error {
+  color: $danger;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+}

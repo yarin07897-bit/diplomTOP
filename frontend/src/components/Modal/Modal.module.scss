@@ -1,0 +1,31 @@
+@use "../../styles/variables" as *;
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 40px 16px;
+  background: rgba(0, 0, 0, 0.4);
+  overflow-y: auto;
+}
+
+.window {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 16px;
+  background: $surface;
+  border-radius: 6px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.title {
+  margin: 0;
+}

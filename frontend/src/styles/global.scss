@@ -1,0 +1,70 @@
+@use "variables" as *;
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font: 15px/1.4 system-ui, sans-serif;
+  background: $bg;
+  color: $text;
+}
+
+a {
+  color: $primary;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 1.5rem;
+}
+
+h2 {
+  margin: 24px 0 8px;
+  font-size: 1.1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: $surface;
+}
+
+th,
+td {
+  padding: 8px 10px;
+  border-bottom: 1px solid $border;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #f9fafb;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+  padding: 6px 10px;
+  border: 1px solid $border-strong;
+  border-radius: 4px;
+  background: $surface;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  color: #52606d;
+}
+
+label input,
+label select,
+label textarea {
+  display: block;
+  width: 100%;
+  margin-top: 2px;
+}
